@@ -1,0 +1,4 @@
+SmApiBoolean -> solidcore: SmApiBoolean: boolean::merge::p2::make_faceuse: the radial sector search at a common edge found no face use of the other operand; caused by topology::edge: no radial sector lies between the faces
+numeric arguments are not recorded
+input a: 000000-SmApiBoolean-a.smb
+input b: 000000-SmApiBoolean-b.smb
